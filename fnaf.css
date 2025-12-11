@@ -1,0 +1,231 @@
+/* ===========================
+      ESTILO GENERAL FNAF
+   ============================ */
+
+body {
+  background: #0a0a0a url("https://i.imgur.com/6I3Oa7H.png");
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* ===========================
+           HEADER
+   ============================ */
+
+header {
+  background: #000;
+  padding: 20px 40px;
+  border-bottom: 4px solid #ff0000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffcc00;
+  font-size: 32px;
+  text-shadow: 0 0 10px red, 3px 3px 5px #660000;
+  animation: glitch 1.8s infinite;
+}
+
+.subtitulo {
+  color: #ff4444;
+  text-shadow: 0 0 8px #880000;
+  font-size: 14px;
+}
+
+/* Glitch suave */
+@keyframes glitch {
+  0% { text-shadow: 2px 2px red; }
+  25% { text-shadow: -2px 2px #ff0000; }
+  50% { text-shadow: 2px -2px #660000; }
+  75% { text-shadow: -3px -3px red; }
+  100% { text-shadow: 2px 2px red; }
+}
+
+.logo-img {
+  width: 260px;
+  border-radius: 10px;
+  border: 2px solid #ffcc00;
+  box-shadow: 0 0 15px red;
+  transition: 0.3s;
+}
+
+.logo-img:hover {
+  transform: scale(1.06);
+}
+
+
+
+/* ===========================
+            NAV
+   ============================ */
+
+nav {
+  background: #111;
+  padding: 12px;
+  text-align: center;
+  border-bottom: 3px solid red;
+  box-shadow: 0 0 12px red inset;
+}
+
+nav a {
+  color: #ffcc00;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  text-shadow: 0 0 8px red;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 15px red;
+}
+
+
+
+/* ===========================
+            FORM
+   ============================ */
+
+.contenedor-form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.pedido-form {
+  background: rgba(20,20,20,0.9);
+  width: 400px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #ffcc00;
+  box-shadow: 0 0 15px #ffcc00;
+  transition: 0.3s;
+}
+
+.pedido-form:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px #ffcc00;
+}
+
+.pedido-form input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 5px;
+  background: #111;
+  border: 1px solid #ffcc00;
+  color: white;
+  transition: 0.3s;
+}
+
+.pedido-form input[type="text"]:focus {
+  border-color: red;
+  box-shadow: 0 0 10px red;
+}
+
+.producto-item {
+  margin-top: 15px;
+}
+
+
+
+/* ===========================
+         BOTÓN
+   ============================ */
+
+input[type="submit"] {
+  background: linear-gradient(#ff0000, #880000);
+  border: 2px solid #ff4444;
+  padding: 12px;
+  width: 100%;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-size: 16px;
+  text-shadow: 0 0 5px black;
+  box-shadow: 0 0 15px red;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(#ff4444, #660000);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px red;
+}
+
+
+
+/* ===========================
+            FOOTER
+   ============================ */
+
+footer {
+  background-color: #0d0d0d;
+  color: #ffd700;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  border-top: 3px solid #ff0000;
+  text-shadow: 0 0 12px red;
+}
+
+.warning {
+  color: #ff4444;
+  font-weight: bold;
+  text-shadow: 0 0 10px red;
+}
+
+
+
+/* ===========================
+       RESPONSIVE
+   ============================ */
+
+@media (max-width: 900px) {
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo-img {
+    width: 220px;
+    margin-top: 15px;
+  }
+
+  .pedido-form {
+    width: 80%;
+  }
+}
+
+@media (max-width: 600px) {
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .logo-img {
+    width: 180px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+    font-size: 16px;
+  }
+
+  .pedido-form {
+    width: 90%;
+  }
+}

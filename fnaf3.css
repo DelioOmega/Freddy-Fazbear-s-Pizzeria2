@@ -1,0 +1,121 @@
+/* ===========================
+      FONDO & TIPOGRAFÍA
+   =========================== */
+
+body {
+  background: #0a0a0a ;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+
+
+/* ===========================
+      CONTENEDOR FACTURA
+   =========================== */
+
+.factura-container {
+  width: 420px;
+  background: rgba(20,20,20,0.92);
+  padding: 25px;
+  border-radius: 15px;
+
+  border: 3px solid #ffcc00;
+  box-shadow: 0 0 25px #ff0000, 0 0 10px #ffcc00 inset;
+  
+  backdrop-filter: blur(3px);
+  
+  transition: all 0.35s ease;
+}
+
+.factura-container:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 35px red, 0 0 15px #ffcc00 inset;
+  border-color: #fff06a;
+}
+
+
+
+/* ===========================
+         TÍTULOS
+   =========================== */
+
+h1 {
+  text-align: center;
+  color: #ffcc00;
+  font-size: 26px;
+
+  text-shadow: 0 0 10px red, 2px 2px 5px #660000;
+  animation: glitch 1.5s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 2px red; }
+  25% { text-shadow: -2px 2px red; }
+  50% { text-shadow: 2px -2px #660000; }
+  75% { text-shadow: -3px -3px #ff0000; }
+  100% { text-shadow: 2px 2px red; }
+}
+
+h2 {
+  margin-top: 20px;
+  text-align: center;
+  color: #ff4444;
+  font-size: 20px;
+  text-shadow: 0 0 10px red;
+  transition: all 0.3s ease;
+}
+
+h2:hover {
+  transform: scale(1.1);
+}
+
+
+/* ===========================
+       TEXTO & PRECIOS
+   =========================== */
+
+p {
+  font-size: 18px;
+  margin: 10px 0;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+p:hover {
+  transform: scale(1.02);
+  text-shadow: 0 0 10px #ffcc00;
+}
+
+.precio {
+  float: right;
+  color: #ff4444;
+  font-weight: bold;
+  text-shadow: 0 0 10px red;
+
+  transition: all 0.3s ease;
+}
+
+.precio:hover {
+  color: #ffaa99;
+  transform: scale(1.15);
+}
+
+
+
+/* ===========================
+           SEPARADOR
+   =========================== */
+
+hr {
+  border: none;
+  border-top: 1px solid #ffcc00;
+  margin: 15px 0;
+  box-shadow: 0 0 5px #ffcc00;
+}

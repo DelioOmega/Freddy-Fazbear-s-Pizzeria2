@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freddy Fazbear's Pizzeria</title>
+  <link rel="stylesheet" href="fnaf.css"> 
+</head>
+
+<body>
+
+  <!-- ===========================
+           ENCABEZADO
+  ============================ -->
+  <header class="header">
+      <div class="header-text">
+        <h1>Freddy Fazbear's Pizzeria</h1>
+        <span class="subtitulo">Sabor garantizado… vigilancia no incluida</span>
+      </div>
+
+      <img src="fnaf3/fnaf2.png" 
+           alt="FNAF Logo" 
+           class="logo-img">
+  </header>
+
+ 
+  <nav class="nav">
+    <a href="https://www.youtube.com/watch?v=Qabp7lXDQOg">Lore de FNAF</a>
+    <a href="https://www.youtube.com/watch?v=gk-aCL6eyGc&list=RDgk-aCL6eyGc&start_radio=1">Música</a>
+    <a href="https://www.youtube.com/watch?v=dNzfIBqb4z0">Diversión</a>
+  </nav>
+
+
+
+
+
+    <section>
+  <div class="contenedor-form">
+    
+    <form method="post" action="ejer.php" class="pedido-form">
+
+      <label>Nombre:</label>
+      <input type="text" name="nombre">
+
+      <label>Dirección:</label>
+      <input type="text" name="direccion">
+
+      <div class="producto-item">
+        <label class="producto">
+          <input type="checkbox" name="jamonqueso">
+          Jamón y Queso
+        </label>
+        <input type="text" name="cantjamonqueso" size="3" placeholder="Cant.">
+      </div>
+
+      <div class="producto-item">
+        <label class="producto">
+          <input type="checkbox" name="napolitana">
+          Napolitana
+        </label>
+        <input type="text" name="cantnapolitana" size="3" placeholder="Cant.">
+      </div>
+
+      <div class="producto-item">
+        <label class="producto">
+          <input type="checkbox" name="muzzarella">
+          Muzzarella
+        </label>
+        <input type="text" name="cantmuzzarella" size="3" placeholder="Cant.">
+      </div>
+
+      <div class="producto-item">
+        <label class="producto">
+          <input type="checkbox" name="hawaiana">
+          Hawaiana
+        </label>
+        <input type="text" name="canthawaiana" size="3" placeholder="Cant.">
+      </div>
+
+      <input type="submit" value="Confirmar Pedido">
+
+    </form>
+
+  </div>
+</section>
+
+
+
+
+  
+  <footer>
+    <p>Freddy Fazbear's Pizzeria © 2025</p>
+    <p class="warning">⚠ Advertencia: La empresa no se hace responsable por desapariciones misteriosas.</p>
+  </footer>
+<script src="js.js"></script>
+</body>
+</html>
